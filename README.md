@@ -28,6 +28,9 @@ Open http://localhost:3000. Player notes, bookmarks, reader page, weekly goal, a
 - Search `/search`
 - Profile `/profile`
 
-## Deploy
+## Live demo
 
-Push this folder to GitHub, import the repository in Vercel, and use the default Next.js build settings (`npm run build`). No environment variables are required.
+- Site: https://hulkenstein-ui-redesign-demo.vercel.app
+- Source: https://github.com/rak-oss/hulkenstein-ui-redesign-demo
+
+This is a design demo only. Vercel was first deployed from uploaded source; automatic deploys from GitHub need the repo connected in the Vercel project later. No environment variables are required.
